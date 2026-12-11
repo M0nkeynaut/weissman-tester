@@ -18,6 +18,8 @@ Man zieht eine Datei in die Weboberfläche oder wählt eine der Testdaten. Das T
 
 Für jedes Verfahren misst das Tool die Grösse und die Zeit für Packen und Entpacken. Es prüft auch, ob beim Entpacken wieder genau das Original herauskommt. Daraus berechnet es den Weissman-Score und zeigt die Rangliste als Balkendiagramm.
 
+Die Oberfläche erinnert an das Finale des Start-up-Wettbewerbs aus der Serie: Der Score des Siegers erscheint gross auf einer Leinwand, darunter steht die Rangliste. Ab 5.2 fliegt Konfetti.
+
 Zum Vergleich sind zwei Werte aus der Serie eingezeichnet: **2.89** (Hooli Nucleus, in der Serie die „theoretische Grenze“) und **5.2** (Pied Piper mit „Middle-out“).
 
 ### Die Formel
@@ -106,6 +108,10 @@ Dann ist die Oberfläche unter `http://<IP des Containers>:8752/` erreichbar. Es
 | --- | --- |
 | `weissman.py` | Messung, Formel, Testdaten, Webserver und Terminal-Ausgabe |
 | `static/index.html` | Weboberfläche (HTML, CSS und JavaScript in einer Datei) |
+
+## Hinweis
+
+Inoffizielles Fan-Projekt ohne Verbindung zu HBO oder der Serie „Silicon Valley“. Es verwendet keine Logos oder Bilder aus der Serie.
 
 ## Mitwirkende
 
