@@ -489,6 +489,10 @@ drop.addEventListener("drop", (e) => {
   if (e.dataTransfer.files[0]) testFile(e.dataTransfer.files[0]);
 });
 buttons.forEach((b) => b.addEventListener("click", () => testSample(b.dataset.sample)));
+
+// Testdaten direkt über die Adresse starten, z. B. http://127.0.0.1:8752/?test=zeros
+const autoTest = new URLSearchParams(location.search).get("test");
+if (["text", "log", "random", "zeros"].includes(autoTest)) testSample(autoTest);
 </script>
 </body>
 </html>

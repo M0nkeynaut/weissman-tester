@@ -62,6 +62,8 @@ python weissman.py
 
 Danach öffnet sich der Browser mit `http://127.0.0.1:8752/`. Beenden mit Strg+C.
 
+Mit `?test=text`, `?test=log`, `?test=random` oder `?test=zeros` hinter der Adresse startet der Test mit den passenden Testdaten sofort, zum Beispiel `http://127.0.0.1:8752/?test=zeros`.
+
 Ohne Browser direkt im Terminal:
 
 ```
